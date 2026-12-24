@@ -1,0 +1,8 @@
+{
+  "name": "Prof. Dr. M. H. M. Delwar Hossain | Medical Portfolio",
+  "description": "Official medical portfolio and website of Brig. Gen. (Retd.) Prof. Dr. M. H. M. Delwar Hossain, Senior Anesthesiologist, Critical Care & Pain Management Specialist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

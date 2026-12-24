@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #075B96;
+    --color-navy: #123B5D;
+    --color-teal: #008C9A;
+    --color-medgreen: #07866B;
+    --color-lightblue: #EAF5F8;
+    --color-bg: #F8FBFD;
+    --color-text: #243746;
+    --color-muted: #718096;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F8FBFD;
+    color: #243746;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Glassmorphism primitives */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(18, 59, 93, 0.06);
+}
+
+.glass-panel-subtle {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(234, 245, 248, 0.8);
+  box-shadow: 0 4px 20px 0 rgba(7, 91, 150, 0.04);
+}
+
+.glass-panel-dark {
+  background: rgba(18, 59, 93, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Subtle gradient text */
+.text-gradient {
+  background: linear-gradient(135deg, #075B96 0%, #008C9A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-navy {
+  background: linear-gradient(135deg, #123B5D 0%, #075B96 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
